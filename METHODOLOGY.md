@@ -1,11 +1,11 @@
-# Motivated Compression — Design Decisions and Implementation Methodology
+# Motivated Compression — Methodology
 
 This document explains **what** the experiment does, **why** each design choice was made, and **how**
 the code implements it. It is written so the methods section of the paper can be lifted from it directly.
 
 ---
 
-## 1. The question, and why it is new
+## 1. The question
 
 Multi-agent scientific systems pass findings between agents in natural language. Every handoff is
 lossy compression: context windows, token budgets and cost pressure (e.g. AgentPrune-style pruning)
