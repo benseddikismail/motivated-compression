@@ -10,7 +10,7 @@ This README is written as the implementation of the paper: it follows the paper'
 (question, design, implementation, results, limitations) and lists the next steps needed to finish the study.
 [METHODOLOGY.md](METHODOLOGY.md) holds the longer design rationale and the full list of deviations from the plan.
 
-**Status.** Workshop-scale study: six open 4–8B models, one domain (drug-combination screening), assigned
+**Status.** Accepted at the ELLIS UnConference 2026 workshop (see [Citation](#11-citation)). Workshop-scale study: six open 4–8B models, one domain (drug-combination screening), assigned
 (not self-generated) beliefs. The results are real but small in several places, and the limitations section
 says where. Section 9 lists what is needed to turn this into a full study.
 
@@ -335,4 +335,16 @@ All numbers are in `analysis/summary.md` and the `analysis/T*.csv` tables; figur
 
 ## 11. Citation
 
-The paper is under double-blind review; a citation entry will be added after the review period.
+The paper was accepted at the ELLIS UnConference 2026 workshop *Multi-Agent AI for Scientific Discovery*
+and is available on [OpenReview](https://openreview.net/forum?id=LYfS0fHMb0). If you use this code or data, please cite:
+
+```bibtex
+@inproceedings{
+seddik2026motivated,
+title={Motivated compression: Selective reporting in scientific agent teams},
+author={Ismail Ben seddik},
+booktitle={Multi-Agent AI for Scientific Discovery {\textemdash} ELLIS UnConference 2026},
+year={2026},
+url={https://openreview.net/forum?id=LYfS0fHMb0}
+}
+```
