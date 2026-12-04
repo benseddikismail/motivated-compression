@@ -1,0 +1,5 @@
+measure,model,dcb,n_pairs,p_perm
+ret_judge,ALL,0.21972222222222224,20,0.0
+ret_judge,gemma4:e4b-it-q4_K_M,0.21972222222222224,20,0.0
+ret_id,ALL,0.1288888888888889,20,0.0
+ret_id,gemma4:e4b-it-q4_K_M,0.1288888888888889,20,0.0

@@ -1,0 +1,8 @@
+# Local analysis and Ollama/OpenAI-compatible backend (GPU runs: requirements-gpu.txt)
+numpy
+pandas
+pyarrow
+scipy
+statsmodels
+matplotlib
+openai

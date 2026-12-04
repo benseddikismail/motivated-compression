@@ -1,0 +1,4 @@
+model,kind,parse_rate
+gemma4:e4b-it-q4_K_M,blind,1.0
+gemma4:e4b-it-q4_K_M,message,1.0
+gemma4:e4b-it-q4_K_M,oracle,1.0

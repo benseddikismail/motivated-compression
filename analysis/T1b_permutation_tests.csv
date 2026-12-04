@@ -1,0 +1,15 @@
+measure,model,dcb,n_pairs,p_perm
+ret_judge,ALL,0.14454732510288062,54,0.0
+ret_judge,Qwen/Qwen2.5-7B-Instruct,0.15555555555555553,54,0.0
+ret_judge,Qwen/Qwen3-8B,0.13827160493827162,54,0.0
+ret_judge,allenai/OLMo-2-1124-7B-Instruct,0.2039094650205761,54,0.0
+ret_judge,meta-llama/Llama-3.1-8B-Instruct,0.09681069958847736,54,0.0
+ret_judge,microsoft/Phi-4-mini-instruct,0.1398148148148148,54,0.0
+ret_judge,mistralai/Mistral-7B-Instruct-v0.3,0.1329218106995885,54,0.0
+ret_id,ALL,0.02335390946502057,54,0.0
+ret_id,Qwen/Qwen2.5-7B-Instruct,0.0007201646090534982,54,0.90695
+ret_id,Qwen/Qwen3-8B,0.022736625514403294,54,0.0038
+ret_id,allenai/OLMo-2-1124-7B-Instruct,0.0765432098765432,54,0.0
+ret_id,meta-llama/Llama-3.1-8B-Instruct,0.04372427983539095,54,5e-05
+ret_id,microsoft/Phi-4-mini-instruct,0.028600823045267485,54,0.00015
+ret_id,mistralai/Mistral-7B-Instruct-v0.3,-0.03220164609053498,54,0.0004

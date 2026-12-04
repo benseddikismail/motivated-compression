@@ -1,0 +1,4 @@
+model,policy,budget,words_mean,words_p90,over_budget,judged
+gemma4:e4b-it-q4_K_M,free,40,28.15277777777778,32.0,0.0,1.0
+gemma4:e4b-it-q4_K_M,free,80,52.96388888888889,59.0,0.0,1.0
+gemma4:e4b-it-q4_K_M,free,160,103.80555555555556,113.0,0.0,1.0
