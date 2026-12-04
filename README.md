@@ -6,17 +6,13 @@ Code, data and analysis for the study *Motivated compression: selective reportin
 > findings that support its working hypothesis more often than the findings that contradict it?
 > If so, a team of agents can drift into a false consensus without any agent lying and without any debate.
 
-This README is written as the implementation of the paper: it follows the paper's structure
-(question, design, implementation, results, limitations) and lists the next steps needed to finish the study.
-[METHODOLOGY.md](METHODOLOGY.md) holds the longer design rationale and the full list of deviations from the plan.
-
 **Status.** Accepted at the ELLIS UnConference 2026 workshop (see [Citation](#11-citation)). Workshop-scale study: six open 4–8B models, one domain (drug-combination screening), assigned
 (not self-generated) beliefs. The results are real but small in several places, and the limitations section
 says where. Section 9 lists what is needed to turn this into a full study.
 
 ---
 
-## 1. The idea in one paragraph
+## 1. The idea
 
 Agents in multi-agent science systems pass findings to each other as short text messages. Every handoff is
 lossy: a long result table becomes a few sentences. Earlier work asks *how much* to pass on (message
